@@ -1,6 +1,7 @@
 
 ## preconditions
 - installed Firefox
+- installed Java Runtime Environment
 
 ## technology
 - PHP
