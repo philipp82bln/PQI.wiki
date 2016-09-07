@@ -1,4 +1,3 @@
-# Documentation
 
 ## preconditions
 - installed Firefox
