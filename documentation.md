@@ -11,6 +11,6 @@ how to run
 - run selenium: java -jar selenium-server-standalone.jar
 - run the test: php codecept.phar run tests/acceptance/ScenariosCest.php
 
-You can find the report file only if the test failed under /tests/_output. I prefer to see frequently reports in Jenkins, not in the project.
+You can find the report file only if the test failed under /tests/_output (PNG + HTML). I prefer to see frequently reports in Jenkins, not in the project.
 
 ScenariosCest.php is using Step and Page classes, you can find under /tests/_support/Step (or Page)
