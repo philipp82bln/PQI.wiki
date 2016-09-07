@@ -16,8 +16,8 @@
 - run the test (root): `php codecept.phar run tests/acceptance/ScenariosCest.php`
 
 
-You can find the report file only if the test failed under /tests/_output (PNG + HTML). I prefer to see frequently reports in Jenkins, not in the project.
+You can find the report file for failed test under `/tests/_output` (PNG + HTML). I prefer to see frequently reports in Jenkins, not in the project.
 
-ScenariosCest.php is using Step and Page classes, you can find under /tests/_support/Step (or Page)
+ScenariosCest.php is using Step and Page classes, you can find under `/tests/_support/Step` (or Page)
 
 - test run < 7sec with Firefox
