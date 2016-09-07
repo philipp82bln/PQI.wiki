@@ -1,5 +1,8 @@
 # Documentation
 
+preconditions
+- installed Firefox
+
 technology
 - PHP
 - Codeception
