@@ -10,7 +10,7 @@
 - Selenium Webdriver
 
 ## how to run
-- clone/download the project to the folder of your choice. note: selenium and codeception is already part of the project
+- clone/download the project to the root of your project (no subfolder). note: selenium and codeception is already part of the project
 - run selenium (root): `java -jar selenium-server-standalone.jar`
 - run the test (root): `php codecept.phar run tests/acceptance/ScenariosCest.php --debug`
 
