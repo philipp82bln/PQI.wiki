@@ -1,6 +1,6 @@
 # Documentation
 
-preconditions
+## preconditions
 - installed Firefox
 
 technology
