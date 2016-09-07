@@ -15,4 +15,4 @@ You can find the report file only if the test failed under /tests/_output (PNG +
 
 ScenariosCest.php is using Step and Page classes, you can find under /tests/_support/Step (or Page)
 
-#testrun < 7sec with Firefox
+test run < 7sec with Firefox
