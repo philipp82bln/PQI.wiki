@@ -12,7 +12,7 @@
 ## how to run
 - clone/download the project to the root of your project (no subfolder). note: selenium and codeception is already part of the project
 - run selenium (root): `java -jar selenium-server-standalone.jar`
-- run the test (root): `php codecept.phar run tests/acceptance/ScenariosCest.php --debug`
+- run the test (root): `php codecept.phar run tests/acceptance/ScenariosCest.php`
 
 
 You can find the report file only if the test failed under /tests/_output (PNG + HTML). I prefer to see frequently reports in Jenkins, not in the project.
