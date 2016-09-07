@@ -14,3 +14,5 @@ how to run
 You can find the report file only if the test failed under /tests/_output (PNG + HTML). I prefer to see frequently reports in Jenkins, not in the project.
 
 ScenariosCest.php is using Step and Page classes, you can find under /tests/_support/Step (or Page)
+
+#testrun < 7sec with Firefox
